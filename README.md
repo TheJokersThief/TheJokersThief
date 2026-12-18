@@ -1,17 +1,17 @@
 ![](images/profile_banner.png)
 
-Site Reliability Engineer with a focus on the human side of engineering. 
+Site Reliability Engineer in Cork, Ireland. I care about the human side of engineering, and I'm just trying my best to be a kind one.
 
-## Connect with me:
-[Website][website] | 
-[Twitter][twitter] |
-[LinkedIn][linkedin]
-<br />
+[Website](https://iamevan.me) | [LinkedIn](https://www.linkedin.com/in/thejokersthief/)
 
-[website]: https://iamevan.me
-[twitter]: https://twitter.com/thejokersthief
-[linkedin]: https://www.linkedin.com/in/thejokersthief/
-## Latest Blog Posts:
+## Projects
+
+- [daft-scraper](https://github.com/TheJokersThief/daft-scraper): a library for scraping listings from daft.ie.
+- [Banshee](https://github.com/TheJokersThief/Banshee): manages large-scale code changes and their pull requests across a GitHub organisation.
+- [cicdbestpractices](https://github.com/TheJokersThief/cicdbestpractices): an open source knowledge base on CI/CD patterns.
+- [linkace-cli](https://github.com/TheJokersThief/linkace-cli): a command line client for the LinkAce API.
+
+## Latest blog posts
 <!-- BLOG-POST-LIST:START -->
 - [Where did the rest go?](https://iamevan.me/blog/where-did-the-rest-go/)
 - [Risks of LLMs in the SDLC](https://iamevan.me/blog/risks-of-llms-in-the-sdlc/)
@@ -19,14 +19,3 @@ Site Reliability Engineer with a focus on the human side of engineering.
 - [The Theory Behind Understanding Failure](https://iamevan.me/blog/the-theory-behind-understanding-failure/)
 - [4d6 Psychic Damage: The effects of meaningless work](https://iamevan.me/blog/4d6-psychic-damage/)
 <!-- BLOG-POST-LIST:END -->
-
-## Featured Blog Posts:
-[<img align="left" src="images/post1.png" width="21%" />][post1]
-[<img align="left" src="images/post2.png" width="21%" />][post2]
-[<img align="left" src="images/post3.png" width="21%" />][post3]
-[<img align="left" src="images/post4.png" width="21%" />][post4]
-
-[post1]: https://iamevan.me/blog/psychological-safety-and-the-only-pyramid-scheme-that-works
-[post2]: https://iamevan.me/blog/cicd-best-practises
-[post3]: https://iamevan.me/blog/the-importance-of-a-golden-path
-[post4]: https://iamevan.me/blog/improving-reliability-by-splitting-up-api-breaking-changes
