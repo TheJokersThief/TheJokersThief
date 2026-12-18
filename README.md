@@ -1,6 +1,6 @@
 ![](images/profile_banner.png)
 
-Permanently-Remote Service Reliability Engineer with a focus on the human side of engineering. 
+Site Reliability Engineer with a focus on the human side of engineering. 
 
 ## Connect with me:
 [Website][website] | 
