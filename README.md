@@ -2,7 +2,7 @@
 
 Site Reliability Engineer in Cork, Ireland. I care about the human side of engineering, and I'm just trying my best to be a kind one.
 
-[Website](https://iamevan.me) | [LinkedIn](https://www.linkedin.com/in/thejokersthief/)
+[Website](https://iamevan.me) | [LinkedIn](https://www.linkedin.com/in/evansmithireland/)
 
 ## Projects
 
